@@ -35,7 +35,7 @@ Once you decide what file to select (based on size,format etc.), then copy the l
 
 Now open a terminal in Ubuntu or command prompt in windows and type the following:
 
-`aria2c your-copied-link`
+`aria2c your-copied-link`    and  (dont press enter too hard!)
 
 Thank You !
 
