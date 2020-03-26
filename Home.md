@@ -16,7 +16,9 @@ Linux user can customize it a little bit as follows:
 How to download movies using aria2:
 
 Search movies using this URL format in google:
+
 `“YOUR SEARCH TERM HERE” -inurl:(htm|html|php|pls|txt) intitle:index.of “last modified” (mkv|mp4|avi|mp4|webm)`
+
 You will get search results similar to the below picture:
 ![links from google](https://github.com/ddeka0/random_programs/blob/master/links.PNG)
 
