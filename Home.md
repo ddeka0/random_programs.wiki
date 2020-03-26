@@ -22,3 +22,20 @@ Search movies using this URL format in google:
 You will get search results similar to the below picture:
 ![links from google](https://github.com/ddeka0/random_programs/blob/master/links.PNG)
 
+Select your required file form the directories or available links:
+
+![](https://github.com/ddeka0/random_programs/blob/master/links2.PNG)
+
+![](https://github.com/ddeka0/random_programs/blob/master/links3.PNG)
+
+Once you decide what file to select (based on size,format etc.), then copy the link for that file as shown below:
+
+![](https://github.com/ddeka0/random_programs/blob/master/link4.png)
+
+
+Now open a terminal in Ubuntu or command prompt in windows and type the following:
+
+`aria2c your-copied-link`
+
+Thank You !
+
